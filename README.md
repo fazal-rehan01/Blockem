@@ -30,9 +30,7 @@ Optional scheduled remote list updates are disabled by default. Only after enabl
 
 Settings, custom lists, remote list caches, password hashes, temporary pause state, and the bounded 20-entry activity log are stored in `browser.storage.local`. Activity entries contain only a hostname, reason, and timestamp. Block pages do not retain the original URL, and response scanning does not store page contents. Blockem does not collect or transmit browsing history, page content, URLs, search terms, passwords, telemetry, or settings. The only network activity is the explicitly enabled remote-list fetches to the user's configured sources.
 
-## Known limitations
 
-Keyword filtering operates on URL text using word boundaries and may miss obfuscated terms or occasionally match a legitimate address. Visual/media filtering is heuristic: it checks media URLs and accessible metadata (`alt`, `title`, `aria-label`, and lazy-load attributes), not image pixels, so it cannot identify content from visual appearance alone. Dynamic filtering can be disabled independently to reduce page observation overhead. Response inspection is limited to main-frame HTML and only observes configured blocklist domain strings; encrypted content is inspected locally after Firefox receives it, but arbitrary content classification is not performed.
 
 ## Project layout
 
@@ -43,7 +41,5 @@ Keyword filtering operates on URL text using word boundaries and may miss obfusc
 - `popup.*`, `options.*`, `blocked.*` — accessible extension UI.
 - `blocklists/` — intentionally empty built-in user-managed lists.
 - `build.sh` — Firefox-only packager.
-# Blockem
-# Blockem
-# Blockem
+
 # Blockem
